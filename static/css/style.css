@@ -86,21 +86,31 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  align-items: flex-end;
-  padding: 4rem 10rem 1.5rem 2rem;
+  align-items: center;
+  padding: 4rem 10% 1.5rem;
+}
+
+.conteudo-apresentacao {
+  width: 100%;
+  max-width: 1120px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2.5rem;
+  margin-top: auto;
+  margin-bottom: auto;
 }
 
 .elipse-apresentacao {
   background-color: #eef5fc;
   border: 4px solid #020617;
   border-radius: 63% 37% 54% 46% / 55% 48% 52% 45%;
-  padding: 4.2rem 5.5rem;
+  padding: 3.8rem 5rem;
+  max-width: 680px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  margin-top: auto;
-  margin-bottom: auto;
   transform: rotate(-3deg);
   box-shadow: 12px 12px 0px #38bdf8;
   transition: transform 0.25s ease;
@@ -146,6 +156,14 @@ button:focus-visible {
   font-size: 1.25rem;
   font-weight: bold;
   color: #334155;
+  margin-bottom: 0.55rem;
+}
+
+.resumo-apresentacao {
+  font-size: 0.98rem;
+  font-weight: bold;
+  color: #1e293b;
+  max-width: 480px;
 }
 
 .seta-baixo {
@@ -477,6 +495,8 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  justify-content: space-between;
+  flex: 1;
   gap: 0.6rem;
 }
 
@@ -490,6 +510,11 @@ button:focus-visible {
 .card-projeto:hover .nome-projeto {
   color: #7dd3fc;
   transform: translateX(5px) rotate(-0.8deg);
+}
+
+.descricao-projeto {
+  font-size: 0.9rem;
+  color: #cbd5e1;
 }
 
 .tag-tech {
@@ -561,11 +586,14 @@ button:focus-visible {
   border: 3px solid #020617;
   border-radius: 18px 10px 22px 12px;
   box-shadow: 9px 9px 0 #38bdf8;
-  padding: 1.85rem 1.4rem;
-  min-height: 175px;
+  padding: 1.65rem 1.45rem;
+  min-height: 230px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
+  text-align: center;
+  justify-content: flex-start;
+  gap: 0.8rem;
   overflow: hidden;
   transition:
     transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
@@ -610,8 +638,9 @@ button:focus-visible {
 }
 
 .logo-habilidade {
-  width: 112px;
-  height: 118px;
+  width: 96px;
+  height: 102px;
+  flex-shrink: 0;
   background-color: #eef5fc;
   border: 3px solid #020617;
   border-radius: 26% 18% 24% 20% / 22% 26% 18% 24%;
@@ -619,7 +648,7 @@ button:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0.55rem 0.65rem;
+  padding: 0.45rem 0.55rem;
   transform: rotate(-3deg);
   transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
 }
@@ -631,8 +660,24 @@ button:focus-visible {
 }
 
 .card-habilidade:hover .logo-habilidade {
-  transform: rotate(4deg) scale(1.12);
+  transform: rotate(4deg) scale(1.1);
   background-color: #ffffff;
+}
+
+.nome-habilidade {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 1.15rem;
+  color: #ffffff;
+  transition: color 0.2s ease;
+}
+
+.card-habilidade:hover .nome-habilidade {
+  color: #7dd3fc;
+}
+
+.descricao-habilidade {
+  font-size: 0.9rem;
+  color: #cbd5e1;
 }
 
 .onda-formacao {
@@ -753,8 +798,8 @@ button:focus-visible {
 
 .ano-formacao {
   font-family: "Arial Black", Arial, sans-serif;
-  font-size: 0.9rem;
-  letter-spacing: 1px;
+  font-size: 0.85rem;
+  letter-spacing: 0.6px;
   color: #7dd3fc;
 }
 
@@ -796,7 +841,7 @@ button:focus-visible {
 
 .contato {
   background: linear-gradient(180deg, #1b365d 0%, #244778 100%);
-  padding: 3rem 10% 6rem;
+  padding: 3rem 10% 5.5rem;
 }
 
 .contato-container {
@@ -868,8 +913,8 @@ button:focus-visible {
 }
 
 .icone-contato {
-  width: 84px;
-  height: 84px;
+  width: 76px;
+  height: 76px;
   flex-shrink: 0;
   background-color: #38bdf8;
   color: #0f172a;
@@ -884,8 +929,8 @@ button:focus-visible {
 }
 
 .icone-contato svg {
-  width: 42px;
-  height: 42px;
+  width: 38px;
+  height: 38px;
   display: block;
 }
 
@@ -907,7 +952,34 @@ button:focus-visible {
   transform: translateX(4px);
 }
 
+.rodape-site {
+  background-color: #0b1120;
+  border-top: 3px solid #38bdf8;
+  padding: 1.6rem 10%;
+  text-align: center;
+}
+
+.rodape-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.autoria-rodape {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}
+
+.autoria-rodape strong {
+  color: #38bdf8;
+}
+
 @media (max-width: 960px) {
+  .conteudo-apresentacao {
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
   .card-projeto {
     flex-basis: calc((100% - 1.5rem) / 2);
   }
@@ -932,11 +1004,11 @@ button:focus-visible {
 
   .apresentacao {
     align-items: center;
-    padding: 3rem 1.5rem 1.5rem;
+    padding: 2.5rem 1.5rem 1.5rem;
   }
 
   .elipse-apresentacao {
-    padding: 3.2rem 2.4rem;
+    padding: 2.8rem 2rem;
     box-shadow: 8px 8px 0px #38bdf8;
   }
 
@@ -1009,7 +1081,7 @@ button:focus-visible {
   }
 
   .card-habilidade {
-    min-height: 150px;
+    min-height: 190px;
     box-shadow: 7px 7px 0 #38bdf8;
   }
 
@@ -1033,11 +1105,15 @@ button:focus-visible {
   .card-contato {
     box-shadow: 7px 7px 0 #38bdf8;
   }
+
+  .rodape-site {
+    padding: 1.4rem 1.5rem;
+  }
 }
 
 @media (max-width: 400px) {
   .elipse-apresentacao {
-    padding: 2.6rem 1.6rem;
+    padding: 2.3rem 1.4rem;
     border-radius: 58% 42% 52% 48% / 50% 45% 55% 50%;
   }
 
@@ -1076,6 +1152,8 @@ button:focus-visible {
     scroll-behavior: auto;
   }
 
+  .ilustracao-dev,
+  .elipse-apresentacao,
   .seta-baixo,
   .card-projeto,
   .card-projeto::before,
@@ -1100,6 +1178,8 @@ button:focus-visible {
     transition: none;
   }
 
+  .ilustracao-dev:hover,
+  .elipse-apresentacao:hover,
   .card-projeto:hover,
   .card-projeto:active,
   .card-projeto:hover .preview-projeto img,
